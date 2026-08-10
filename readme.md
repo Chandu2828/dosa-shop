@@ -14,3 +14,7 @@
 * Oil
 * 2 Eggs
 
+## Masala Dosa 
+* Dosa Batter
+* Oil
+* Aloo Masala
